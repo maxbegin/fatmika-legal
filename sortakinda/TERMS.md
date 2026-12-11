@@ -14,8 +14,6 @@ We grant you a personal, non-transferable licence to use the app for your own en
 
 - **Subscriptions** (when offered). The price and period (monthly or yearly) are shown before you buy. A subscription renews automatically at the price shown each period until you cancel. Cancel anytime in Google Play (Payments & subscriptions) at least 24 hours before the renewal date; the unlock stays until the end of the period already paid.
 
-- A purchase of the shared **Fat Mika Pro** pass also unlocks the game where the store page or the app says so.
-
 - Payments, refunds and cancellations are handled by Google Play under its own terms. "Restore purchase" in the app re-applies a purchase made on the same Google Play account.
 
 ## Your progress
