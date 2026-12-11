@@ -9,6 +9,7 @@ served as HTML via GitHub Pages at **https://www.fatmika.com/**.
 | SumDoku (Daily Killer Sudoku) | [page](https://www.fatmika.com/sumdoku/privacy/) · [md](sumdoku/PRIVACY.md) | [page](https://www.fatmika.com/sumdoku/delete-account/) · [md](sumdoku/DELETE-ACCOUNT.md) |
 | Plotto (Daily Shikaku Puzzle) | [page](https://www.fatmika.com/plotto/privacy/) · [md](plotto/PRIVACY.md) | [page](https://www.fatmika.com/plotto/delete-account/) · [md](plotto/DELETE-ACCOUNT.md) |
 | PixPeel (Arrow Puzzle) | [page](https://www.fatmika.com/pixpeel/privacy/) · [md](pixpeel/PRIVACY.md) | not needed (no account, no data) |
+| Charmdeck (Solitaire Roguelike) | [page](https://www.fatmika.com/charmdeck/privacy/) · terms: [page](https://www.fatmika.com/charmdeck/terms/) | not needed (no account; anonymous RevenueCat id only) |
 
 The `*/index.html` pages are the store-facing copies; the markdown files are
 the editable sources. Update both together.
