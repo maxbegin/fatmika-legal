@@ -10,6 +10,7 @@ served as HTML via GitHub Pages at **https://www.fatmika.com/**.
 | Plotto (Daily Shikaku Puzzle) | [page](https://www.fatmika.com/plotto/privacy/) · [md](plotto/PRIVACY.md) | [page](https://www.fatmika.com/plotto/delete-account/) · [md](plotto/DELETE-ACCOUNT.md) |
 | Sorta Kinda (Cozy Shelf Sort) | [page](https://www.fatmika.com/sortakinda/privacy/) · [md](sortakinda/PRIVACY.md); terms: [page](https://www.fatmika.com/sortakinda/terms/) · [md](sortakinda/TERMS.md) | not needed (no account; progress stays on the device) |
 | PixPeel (Arrow Puzzle) | [page](https://www.fatmika.com/pixpeel/privacy/) · [md](pixpeel/PRIVACY.md) | not needed (no account, no data) |
+| Charmdeck (Solitaire Roguelike) | [page](https://www.fatmika.com/charmdeck/privacy/) · terms: [page](https://www.fatmika.com/charmdeck/terms/) | not needed (no account; anonymous RevenueCat id only) |
 
 The `*/index.html` pages are the store-facing copies; the markdown files are
 the editable sources. Update both together.
