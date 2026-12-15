@@ -5,7 +5,7 @@
   "games": [
     { "id": "charmdeck",  "name": "Charmdeck",   "tagline": "Solitaire roguelike at the potion table", "icon": "https://www.fatmika.com/more-games/icons/charmdeck.png",  "android": "app.fatmika.charmdeck",  "ios": null },
     { "id": "sortakinda", "name": "Sorta Kinda", "tagline": "Tidy a cozy shop, shelf by shelf",        "icon": "https://www.fatmika.com/more-games/icons/sortakinda.png", "android": "app.fatmika.sortakinda", "ios": null },
-    { "id": "nonopix",    "name": "NonoPix",     "tagline": "A daily picture logic puzzle",            "icon": "https://www.fatmika.com/more-games/icons/nonopix.png",    "android": "app.nono.daily",         "ios": null },
+    { "id": "nonopix",    "name": "NonoPix",     "tagline": "A daily picture logic puzzle",            "icon": "https://www.fatmika.com/more-games/icons/nonopix.png",    "android": "app.nono.daily",         "ios": "6761322057" },
     { "id": "sumdoku",    "name": "SumDoku",     "tagline": "Daily killer sudoku",                     "icon": "https://www.fatmika.com/more-games/icons/sumdoku.png",    "android": "app.fatmika.sumdoku",    "ios": null },
     { "id": "plotto",     "name": "Plotto",      "tagline": "Daily shikaku puzzle",                    "icon": "https://www.fatmika.com/more-games/icons/plotto.png",     "android": "app.fatmika.plotto",     "ios": null }
   ]
