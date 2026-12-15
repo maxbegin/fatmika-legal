@@ -58,6 +58,7 @@ accounts that haven't been used in 12 months may be deleted automatically.
   [revenuecat.com/privacy](https://www.revenuecat.com/privacy).
 - **Expo / EAS** for OTA updates and (if opted-in) push delivery — see
   [expo.dev/privacy](https://expo.dev/privacy).
+- **www.fatmika.com** for the More Games list: at most once a day the app downloads the list of our other games and their icons from our website, which GitHub Pages hosts. Nothing about you is sent with it; like any web request, GitHub sees your IP address — see [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## Children
 

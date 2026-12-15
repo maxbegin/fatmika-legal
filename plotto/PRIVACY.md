@@ -69,6 +69,7 @@ this identifier on screen.
   *completed* solve records (anonymous id, puzzle, solve time, hints, date).
   They contain no name or email. The current app does not display other
   players' records.
+- **www.fatmika.com** for the More Games list: at most once a day the app downloads the list of our other games and their icons from our website, which GitHub Pages hosts. Nothing about you is sent with it; like any web request, GitHub sees your IP address — see [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 We do not sell your data and we do not use it for advertising.
 
