@@ -16,3 +16,5 @@ The `*/index.html` pages are the store-facing copies; the markdown files are
 the editable sources. Update both together.
 
 Questions: **contact@fatmika.com**
+
+Game pages: `<game>/index.html` (NonoPix, SumDoku, Plotto, Charmdeck, Sorta Kinda, PixPeel) share `assets/site.css`; their images are WebP copies of each app's store art in `assets/games/<game>/` (icon 256, feature graphic 1024, screenshots 540 wide).
