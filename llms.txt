@@ -1,0 +1,32 @@
+# FatMika Games
+
+> FatMika Games (Fat Mika) is a small independent studio making calm puzzle games for phones. Every game is free to download, has no ads, and uses no advertising IDs or analytics SDKs. An optional "Fat Mika Pro" purchase unlocks premium across NonoPix and SumDoku.
+
+Contact: contact@fatmika.com
+
+## Games
+
+- [NonoPix](https://www.fatmika.com/nonopix/): Daily nonogram (picross / griddlers). Fill the grid to reveal pixel art; a new puzzle every day, weekly themes, archive, streaks. Android and iPhone. Free, optional Premium purchase.
+- [SumDoku](https://www.fatmika.com/sumdoku/): Daily killer sudoku (sum sudoku with cages). One puzzle a day matched to your level, plus a three-part weekly challenge. Android; iPhone coming soon. Free, optional Premium purchase.
+- [Plotto](https://www.fatmika.com/plotto/): Daily Shikaku (divide the grid into rectangles, one per number). Daily puzzle from easy to hard, plus worlds of levels. Android; iPhone coming soon. Free.
+- [Charmdeck](https://www.fatmika.com/charmdeck/): Solitaire roguelike set in a night apothecary. Fill potion racks with runs of cards and pick charms that bend the rules. Android; iPhone coming soon. Free.
+- [Sorta Kinda](https://www.fatmika.com/sortakinda/): Cozy shelf-sorting puzzle in a little shop. Match items by kind or by glaze. Android; iPhone coming soon. Free with in-game purchases.
+- [PixPeel](https://www.fatmika.com/pixpeel/): Arrow puzzle — tap arrows off the board to peel back a pixel picture, a new board every day. Coming soon.
+
+## Store links
+
+- [NonoPix on Google Play](https://play.google.com/store/apps/details?id=app.nono.daily)
+- [NonoPix on the App Store](https://apps.apple.com/app/nonopix-pixel-art-puzzles/id6761322057)
+- [SumDoku on Google Play](https://play.google.com/store/apps/details?id=app.fatmika.sumdoku)
+- [Plotto on Google Play](https://play.google.com/store/apps/details?id=app.fatmika.plotto)
+- [Charmdeck on Google Play](https://play.google.com/store/apps/details?id=app.fatmika.charmdeck)
+- [Sorta Kinda on Google Play](https://play.google.com/store/apps/details?id=app.fatmika.sortakinda)
+
+## Privacy and support
+
+- [Legal index](https://www.fatmika.com/legal/): privacy policies, account and data deletion, and terms for every game.
+
+## Optional
+
+- [Emberglass](https://www.fatmika.com/emberglass/): a game engine in development where playing and editing are the same thing, with an AI assistant building into the live world.
+- [Emberglass devlog](https://emberglass.substack.com/)

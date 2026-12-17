@@ -113,6 +113,6 @@ When this policy changes we will update the date at the top of this page.
 
 ---
 
-Plotto is part of [FatMika Games](https://github.com/maxbegin) — the same team
+Plotto is part of [FatMika Games](https://www.fatmika.com/) — the same team
 behind NonoPix and SumDoku. Premium ("Fat Mika Pro") unlocks across the Fat
 Mika puzzle family.

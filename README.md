@@ -18,3 +18,9 @@ the editable sources. Update both together.
 Questions: **contact@fatmika.com**
 
 Game pages: `<game>/index.html` (NonoPix, SumDoku, Plotto, Charmdeck, Sorta Kinda, PixPeel) share `assets/site.css`; their images are WebP copies of each app's store art in `assets/games/<game>/` (icon 256, feature graphic 1024, screenshots 540 wide).
+
+Search and AI agents: `robots.txt`, `sitemap.xml` and `llms.txt` sit at the root.
+Add new pages to `sitemap.xml` and `llms.txt`, and give each game page a
+canonical link and a `MobileApplication` JSON-LD block like the existing ones.
+When a game reaches the App Store, set its `operatingSystem` to "Android, iOS"
+and add the App Store link to its `sameAs` list.
