@@ -83,6 +83,6 @@ bump the in-app revision so a fresh update carries the new policy URL.
 
 ---
 
-NonoPix is part of [FatMika Games](https://github.com/maxbegin) — the same
+NonoPix is part of [FatMika Games](https://www.fatmika.com/) — the same
 team behind SumDoku. Premium ("Fat Mika Pro") unlocks across the whole
 FatMika puzzle family.

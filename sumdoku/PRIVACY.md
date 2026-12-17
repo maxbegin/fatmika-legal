@@ -77,5 +77,5 @@ bump the in-app revision so a fresh OTA carries the new policy URL.
 
 ---
 
-SumDoku is part of [FatMika Games](https://github.com/maxbegin) — the same
+SumDoku is part of [FatMika Games](https://www.fatmika.com/) — the same
 team behind NonoPix. Premium ("Fat Mika Pro") unlocks across both apps.

@@ -230,3 +230,7 @@ footer .mono { font-size: 12px; letter-spacing: 1px; }
   .gallery img { width: 62%; }
   .banner { border-radius: 16px; }
 }
+
+/* How to play (game pages) */
+.how-to { max-width: 70ch; }
+.how-to p { color: var(--dim); font-size: 16px; }
