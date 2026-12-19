@@ -1,6 +1,6 @@
 # PixPeel — Privacy Policy
 
-_Last updated: 2026-12-09_
+_Last updated: 2026-12-19_
 
 This privacy policy applies to the app **PixPeel: Arrow Puzzle** (package `app.fatmika.pixpeel`), published on
 Google Play by the developer **Fat Mika** (FatMika Games — "we", "us"). PixPeel is an arrow puzzle game: tap
@@ -33,6 +33,7 @@ its data removes all of it.
 
 ## Services the app talks to
 
+- **www.fatmika.com** for the More Games list: at most once a day the app downloads the list of our other games and their icons from our website, which GitHub Pages hosts. Nothing about you is sent with it; like any web request, GitHub sees your IP address — see [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 - **Expo** (app updates): the app may check Expo's servers for an update to its own code. That request carries
   standard technical information such as the app version, platform and IP address, and no personal data or game
   progress — [expo.dev/privacy](https://expo.dev/privacy).
