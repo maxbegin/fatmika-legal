@@ -1,6 +1,6 @@
 # Sorta Kinda — Privacy Policy
 
-_Last updated: 2026-12-12_
+_Last updated: 2026-12-19_
 
 This privacy policy applies to the app **Sorta Kinda: Cozy Shelf Sort** (package `app.fatmika.sortakinda`), published on Google Play by the developer **Fat Mika** (FatMika Games — "we", "us"). Sorta Kinda is a puzzle game: slide items between shop shelves until every shelf holds one kind or one glaze. This policy explains what data the app handles and how to contact us. Contact: contact@fatmika.com.
 
@@ -37,6 +37,8 @@ Room 1 is free. The rest of the shop is unlocked by a purchase (a one-time purch
 - No location, microphone, camera, contacts, photos or calendar access.
 
 ## Services the app talks to
+
+- **www.fatmika.com** for the More Games list: at most once a day the app downloads the list of our other games from our website, which GitHub Pages hosts. Nothing about you is sent with it; like any web request, GitHub sees your IP address — see [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 - **Google Play** delivers the app and handles payments under Google's own policy — [policies.google.com/privacy](https://policies.google.com/privacy).
 
