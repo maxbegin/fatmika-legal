@@ -12,6 +12,7 @@ Contact: contact@fatmika.com
 - [Charmdeck](https://www.fatmika.com/charmdeck/): Solitaire roguelike set in a night apothecary. Fill potion racks with runs of cards and pick charms that bend the rules. Android; iPhone coming soon. Free.
 - [Sorta Kinda](https://www.fatmika.com/sortakinda/): Cozy shelf-sorting puzzle in a little shop. Match items by kind or by glaze. Android; iPhone coming soon. Free with in-game purchases.
 - [PixPeel](https://www.fatmika.com/pixpeel/): Arrow puzzle — tap arrows off the board to peel back a pixel picture, a new board every day. Coming soon.
+- [Canary Camp](https://www.fatmika.com/canary-camp/): Mining and packing game. Dig for ore, fit and merge your finds in the pack, get home before the lamp oil runs out, and rebuild a mountain village. Coming soon.
 
 ## Store links
 
