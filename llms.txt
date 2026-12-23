@@ -7,10 +7,10 @@ Contact: contact@fatmika.com
 ## Games
 
 - [NonoPix](https://www.fatmika.com/nonopix/): Daily nonogram (picross / griddlers). Fill the grid to reveal pixel art; a new puzzle every day, weekly themes, archive, streaks. Android and iPhone. Free, optional Premium purchase.
-- [SumDoku](https://www.fatmika.com/sumdoku/): Daily killer sudoku (sum sudoku with cages). One puzzle a day matched to your level, plus a three-part weekly challenge. Android; iPhone coming soon. Free, optional Premium purchase.
-- [Plotto](https://www.fatmika.com/plotto/): Daily Shikaku (divide the grid into rectangles, one per number). Daily puzzle from easy to hard, plus worlds of levels. Android; iPhone coming soon. Free.
-- [Charmdeck](https://www.fatmika.com/charmdeck/): Solitaire roguelike set in a night apothecary. Fill potion racks with runs of cards and pick charms that bend the rules. Android; iPhone coming soon. Free.
-- [Sorta Kinda](https://www.fatmika.com/sortakinda/): Cozy shelf-sorting puzzle in a little shop. Match items by kind or by glaze. Android; iPhone coming soon. Free with in-game purchases.
+- [SumDoku](https://www.fatmika.com/sumdoku/): Daily killer sudoku (sum sudoku with cages). One puzzle a day matched to your level, plus a three-part weekly challenge. Android and iPhone. Free, optional Premium purchase.
+- [Plotto](https://www.fatmika.com/plotto/): Daily Shikaku (divide the grid into rectangles, one per number). Daily puzzle from easy to hard, plus worlds of levels. Android and iPhone. Free.
+- [Charmdeck](https://www.fatmika.com/charmdeck/): Solitaire roguelike set in a night apothecary. Fill potion racks with runs of cards and pick charms that bend the rules. Android and iPhone. Free.
+- [Sorta Kinda](https://www.fatmika.com/sortakinda/): Cozy shelf-sorting puzzle in a little shop. Match items by kind or by glaze. Android and iPhone. Free with in-game purchases.
 - [PixPeel](https://www.fatmika.com/pixpeel/): Arrow puzzle — tap arrows off the board to peel back a pixel picture, a new board every day. Coming soon.
 - [Canary Camp](https://www.fatmika.com/canary-camp/): Mining and packing game. Dig for ore, fit and merge your finds in the pack, get home before the lamp oil runs out, and rebuild a mountain village. Coming soon.
 
@@ -19,9 +19,13 @@ Contact: contact@fatmika.com
 - [NonoPix on Google Play](https://play.google.com/store/apps/details?id=app.nono.daily)
 - [NonoPix on the App Store](https://apps.apple.com/app/nonopix-pixel-art-puzzles/id6761322057)
 - [SumDoku on Google Play](https://play.google.com/store/apps/details?id=app.fatmika.sumdoku)
+- [SumDoku on the App Store](https://apps.apple.com/app/id6845817154)
 - [Plotto on Google Play](https://play.google.com/store/apps/details?id=app.fatmika.plotto)
+- [Plotto on the App Store](https://apps.apple.com/app/id6845817398)
 - [Charmdeck on Google Play](https://play.google.com/store/apps/details?id=app.fatmika.charmdeck)
+- [Charmdeck on the App Store](https://apps.apple.com/app/id6847459995)
 - [Sorta Kinda on Google Play](https://play.google.com/store/apps/details?id=app.fatmika.sortakinda)
+- [Sorta Kinda on the App Store](https://apps.apple.com/app/id6847460080)
 
 ## Privacy and support
 
