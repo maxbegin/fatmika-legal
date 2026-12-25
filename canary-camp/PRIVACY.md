@@ -6,7 +6,7 @@ This privacy policy applies to the app **Canary Camp** (package `com.fatmika.can
 
 ## No accounts, no server of ours
 
-Canary Camp has no sign-up, no login and no server of its own. Your village never leaves your phone through the game. The game uses the internet for two things: buying the full game and checking that you own it, and, only if you say yes, telling us how you play. All of it plays without a connection.
+Canary Camp has no sign-up, no login and no server of its own. Your village never leaves your phone through the game. The game uses the internet for two things: buying the full game and checking that you own it, and, outside the European Union and only if you say yes, telling us how you play. All of it plays without a connection.
 
 ## Purchases
 
@@ -14,7 +14,9 @@ The first part of the game is free. One purchase opens the rest. You pay through
 
 ## How you play
 
-After your second trip into the mine the game asks once whether you want to share how you play. Until you say yes, nothing about it is recorded or sent. If you say no, or close the question, nothing is. You can change your answer at any time with "Share how you play" in Settings.
+In the European Union, Iceland, Liechtenstein, Norway and Switzerland the game does not ask to share how you play, and nothing about it is recorded or sent. The same goes for the overseas regions and territories of these countries, and for Andorra, Monaco, San Marino and Vatican City. The game goes by the region and the time zone your phone is set to. One of them pointing to these places is enough, and if it can read neither, it does not ask. It looks at both on your phone only, without your location and without the internet, and does not store or send them. A phone set to another region and another time zone cannot be recognised. If you said yes somewhere else and then come to one of these places, the game stops once your phone shows it, and deletes the number and everything still waiting. When you leave again, sharing stays off until you switch it on in Settings.
+
+Everywhere else, after your second trip into the mine the game asks once whether you want to share how you play. Until you say yes, nothing about it is recorded or sent. If you say no, or close the question, nothing is. You can change your answer at any time with "Share how you play" in Settings.
 
 If you say yes, the game makes a random number for this copy of the game and sends short notes with it: that you opened the game and on which day after your first one, which trips you made and how deep, which parts of the village and which tools you reached, whether you saw the end of the free part, opened the page "Full game", tapped to buy and got it, and errors. Notes about errors also name your phone model. Each note has the time and the version of the game. Your name, your email address, your place and your phone's own ids are not in it.
 
