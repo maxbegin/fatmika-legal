@@ -1,6 +1,6 @@
 # Canary Camp — Privacy Policy
 
-Last updated: 2026-12-22
+Last updated: 2026-12-25
 
 This privacy policy applies to the app **Canary Camp** (package `com.fatmika.canary`), published on Google Play by the developer **Fat Mika** (FatMika Games, "we", "us"). Contact: contact@fatmika.com.
 
@@ -12,7 +12,11 @@ Canary Camp has no sign-up, no login and no server of its own. We do not collect
 
 The game saves your village, your progress and your settings on your phone only, with copies that protect the save if a file is damaged. "Start over" in Settings deletes your village and its copies. Removing the game, or clearing its data in Android settings, removes everything it saved, except pictures you shared (see below).
 
-If your phone's own backup is turned on, Google may keep a copy of the save in your Google account. We cannot see it.
+If your phone's own backup is turned on, Google may keep a copy of the save in your Google account, and may put it back when you install the game again. We cannot see it.
+
+## Notifications
+
+If you say yes to notifications, the game asks your phone to tell you when long work is finished. These messages are planned and shown by your phone itself. Nothing is sent to us or to anybody else for them. You can turn them off in the game's Settings or in your phone's settings.
 
 ## What we don't collect
 
@@ -24,8 +28,9 @@ If your phone's own backup is turned on, Google may keep a copy of the save in y
 
 ## What leaves your phone only when you choose
 
-- **Sharing a picture of a dive:** the game saves the picture in your phone's Pictures folder, under "Canary Camp", and hands it to the app you pick. We never receive it. The picture stays on your phone until you delete it.
+- **Sharing a dive:** on Android 10 and later the game saves a picture in your phone's Pictures folder, under "Canary Camp", and hands it to the app you pick, with a line of text and a link to the game. On older versions only the text and the link go. We never receive any of it. The picture stays on your phone until you delete it.
 - **Writing to us:** Settings can open an email to us with the game version, your phone model and its Android version already filled in. You can read and change it before you send it. We use your address only to answer you.
+- **Opening a link:** Settings has links to our website and to Google Play. They open in your browser or in the Play app. Like any website, ours sees your internet address when you visit it: GitHub hosts it ([GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)), and its letters come from Google Fonts.
 
 ## Google Play
 

@@ -1,0 +1,54 @@
+# Canary Camp — Privacy Policy
+
+Last updated: 2026-12-25
+
+This privacy policy applies to the app **Canary Camp** (package `com.fatmika.canary`), published on Google Play by the developer **Fat Mika** (FatMika Games, "we", "us"). Contact: contact@fatmika.com.
+
+## No accounts, no server of ours
+
+Canary Camp has no sign-up, no login and no server of its own. Your village never leaves your phone through the game. The game uses the internet for one thing: buying the full game, and checking that you own it. Everything else plays without a connection.
+
+## Purchases
+
+The first part of the game is free. One purchase opens the rest. You pay through **Google Play**, and we never see your payment details. To know what you bought, the game uses **RevenueCat**, a purchase service. RevenueCat receives a random id that it makes for this copy of the game, your purchases in this game (product, price, dates and Google Play's receipt), and basic technical information (game version, phone model, Android version, and the country, worked out from your internet address). None of it is linked to your name or email. RevenueCat works for us and keeps this record so that you can get your purchase back on a new phone, and so that we can see totals of what was sold. Its own policy: [revenuecat.com/privacy](https://www.revenuecat.com/privacy).
+
+## What stays on your phone
+
+The game saves your village, your progress and your settings on your phone only, with copies that protect the save if a file is damaged. "Start over" in Settings deletes your village and its copies. Removing the game, or clearing its data in Android settings, removes everything it saved, except pictures you shared (see below).
+
+If your phone's own backup is turned on, Google may keep a copy of the save in your Google account, and may put it back when you install the game again. We cannot see it.
+
+## Notifications
+
+If you say yes to notifications, the game asks your phone to tell you when long work is finished. These messages are planned and shown by your phone itself. Nothing is sent to us or to anybody else for them. You can turn them off in the game's Settings or in your phone's settings.
+
+## What we don't collect
+
+- No name, email address, phone number or account.
+- No advertising identifiers, and no ads.
+- No analytics or crash-reporting services of our own.
+- No location from your phone's sensors, microphone, camera, contacts or calendar access, and the game cannot see your photos.
+
+## What leaves your phone only when you choose
+
+- **Sharing a dive:** on Android 10 and later the game saves a picture in your phone's Pictures folder, under "Canary Camp", and hands it to the app you pick, with a line of text and a link to the game. On older versions only the text and the link go. We never receive any of it. The picture stays on your phone until you delete it.
+- **Writing to us:** Settings can open an email to us with the game version, your phone model and its Android version already filled in. You can read and change it before you send it. We use your address only to answer you.
+- **Opening a link:** Settings has links to our website and to Google Play. They open in your browser or in the Play app. Like any website, ours sees your internet address when you visit it: GitHub hosts it ([GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)), and its letters come from Google Fonts.
+
+## Google Play
+
+Google Play delivers the game, handles the payment, and may show its own window asking you to rate it. What you write there goes to Google. Google may also show us crash reports and totals from players who chose to share that information with Google. Google's own policy covers all of this: [policies.google.com/privacy](https://policies.google.com/privacy).
+
+We do not sell data and we do not use it for advertising.
+
+## Deleting your data
+
+Your village is on your phone: "Start over" in Settings, or removing the game, deletes it. To have the purchase record at RevenueCat deleted, write to contact@fatmika.com and send us the order number from Google Play's receipt. Google keeps its own record of the order. If you have emailed us and want the messages removed, write to the same address.
+
+## Age
+
+Canary Camp is meant for players aged 13 and over. A purchase needs the Google Play account that pays for it.
+
+## Changes
+
+If the game changes in a way that affects this policy, we will update this page and the date at the top.
