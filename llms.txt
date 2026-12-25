@@ -1,6 +1,6 @@
 # FatMika Games
 
-> FatMika Games (Fat Mika) is a small independent studio making calm puzzle games for phones. Every game is free to download, has no ads, and uses no advertising IDs or analytics SDKs. An optional "Fat Mika Pro" purchase unlocks premium across NonoPix and SumDoku.
+> FatMika Games (Fat Mika) is a small independent studio making calm puzzle games for phones. Every game is free to download, has no ads, and uses no advertising IDs or analytics SDKs. Canary Camp asks players whether they want to share how they play, and sends nothing about it without a yes. An optional "Fat Mika Pro" purchase unlocks premium across NonoPix and SumDoku.
 
 Contact: contact@fatmika.com
 
