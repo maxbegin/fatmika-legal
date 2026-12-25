@@ -16,7 +16,7 @@ One purchase opens the rest of the game. You pay once: it is not a subscription,
 
 Google Play handles payments and refunds under [its refund policies](https://support.google.com/googleplay/answer/2479637). If something went wrong with a purchase, you can also write to us and we will help. A refunded purchase no longer opens the full game. These terms take away none of the rights that the law of your country gives you.
 
-## Gems, coins and finds
+## Coins and finds
 
 Everything you earn in the game is part of the game. It has no value outside it and cannot be exchanged for money.
 
