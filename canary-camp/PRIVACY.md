@@ -6,11 +6,21 @@ This privacy policy applies to the app **Canary Camp** (package `com.fatmika.can
 
 ## No accounts, no server of ours
 
-Canary Camp has no sign-up, no login and no server of its own. Your village never leaves your phone through the game. The game uses the internet for one thing: buying the full game, and checking that you own it. Everything else plays without a connection.
+Canary Camp has no sign-up, no login and no server of its own. Your village never leaves your phone through the game. The game uses the internet for two things: buying the full game and checking that you own it, and, only if you say yes, telling us how you play. All of it plays without a connection.
 
 ## Purchases
 
 The first part of the game is free. One purchase opens the rest. You pay through **Google Play**, and we never see your payment details. To know what you bought, the game uses **RevenueCat**, a purchase service. Nothing goes to RevenueCat until you open the page "Full game" in the game. After that, the game asks again by itself only if you bought the full game or your payment is still on its way. RevenueCat receives a random id that it makes for this copy of the game, your purchases in this game (product, price, dates and Google Play's receipt), and basic technical information (game version, phone model, Android version, and the country, worked out from your internet address). None of it is linked to your name or email. RevenueCat works for us and keeps this record so that you can get your purchase back on a new phone, and so that we can see totals of what was sold. Its own policy: [revenuecat.com/privacy](https://www.revenuecat.com/privacy).
+
+## How you play
+
+After your second trip into the mine the game asks once whether you want to share how you play. Until you say yes, nothing about it is recorded or sent. If you say no, or close the question, nothing is. You can change your answer at any time with "Share how you play" in Settings.
+
+If you say yes, the game makes a random number for this copy of the game and sends short notes with it: that you opened the game and on which day after your first one, which trips you made and how deep, which parts of the village and which tools you reached, whether you saw the end of the free part, opened the page "Full game", tapped to buy and got it, and errors. Notes about errors also name your phone model. Each note has the time and the version of the game. Your name, your email address, your place and your phone's own ids are not in it.
+
+We use this to find out where players stop, whether they come back and what goes wrong. The legal ground is your consent. The notes go to PostHog, a service that stores them for us in the European Union and works for us only. Like every service on the internet it receives your internet address with them; we have set it not to keep that address. The notes are kept for about one year. PostHog's own policy: [posthog.com/privacy](https://posthog.com/privacy).
+
+Switching it off deletes the number and everything that was still waiting on your phone. "Start over" does the same, and makes a new number if your answer was yes. What was sent before stays until its year is over, or until you ask us to delete it (see "Deleting your data").
 
 ## What stays on your phone
 
@@ -26,7 +36,7 @@ If you say yes to notifications, the game asks your phone to tell you when long 
 
 - No name, email address, phone number or account.
 - No advertising identifiers, and no ads.
-- No analytics or crash-reporting services of our own.
+- Nothing about how you play, unless you said yes (see "How you play").
 - No location from your phone's sensors, microphone, camera, contacts or calendar access, and the game cannot see your photos.
 
 ## What leaves your phone only when you choose
@@ -43,7 +53,7 @@ We do not sell data and we do not use it for advertising.
 
 ## Deleting your data
 
-Your village is on your phone: "Start over" in Settings, or removing the game, deletes it. To have the purchase record at RevenueCat deleted, write to contact@fatmika.com and send us the order number from Google Play's receipt. Google keeps its own record of the order. If you have emailed us and want the messages removed, write to the same address.
+Your village is on your phone: "Start over" in Settings, or removing the game, deletes it. To have the purchase record at RevenueCat deleted, write to contact@fatmika.com and send us the order number from Google Play's receipt. Google keeps its own record of the order. To have the events about how you play deleted, send us the number that Settings shows beside "Share how you play" before you switch it off: afterwards neither you nor we can tell which events were yours. If you have emailed us and want the messages removed, write to the same address.
 
 ## Age
 
