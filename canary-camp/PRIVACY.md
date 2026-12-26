@@ -1,12 +1,12 @@
 # Canary Camp — Privacy Policy
 
-Last updated: 2026-12-25
+Last updated: 2026-12-26
 
 This privacy policy applies to the app **Canary Camp** (package `com.fatmika.canary`), published on Google Play by the developer **Fat Mika** (FatMika Games, "we", "us"). Contact: contact@fatmika.com.
 
 ## No accounts, no server of ours
 
-Canary Camp has no sign-up, no login and no server of its own. Your village never leaves your phone through the game. The game uses the internet for two things: buying the full game and checking that you own it, and, outside the European Union and only if you say yes, telling us how you play. All of it plays without a connection.
+Canary Camp has no sign-up, no login and no server of its own. Your village never leaves your phone through the game. The game uses the internet for two things: buying the full game and checking that you own it, and, outside the European Union and the United Kingdom, telling us how you play, which you can switch off in Settings. All of it plays without a connection.
 
 ## Purchases
 
@@ -14,15 +14,15 @@ The first part of the game is free. One purchase opens the rest. You pay through
 
 ## How you play
 
-In the European Union, Iceland, Liechtenstein, Norway and Switzerland the game does not ask to share how you play, and nothing about it is recorded or sent. The same goes for the overseas regions and territories of these countries, and for Andorra, Monaco, San Marino and Vatican City. The game goes by the region and the time zone your phone is set to. One of them pointing to these places is enough, and if it can read neither, it does not ask. It looks at both on your phone only, without your location and without the internet, and does not store or send them. A phone set to another region and another time zone cannot be recognised. If you said yes somewhere else and then come to one of these places, the game stops once your phone shows it, and deletes the number and everything still waiting. When you leave again, sharing stays off until you switch it on in Settings.
+In the European Union, Iceland, Liechtenstein, Norway, Switzerland and the United Kingdom nothing about how you play is recorded or sent. The same goes for the overseas regions and territories of the EU countries and Norway, for Jersey, Guernsey, the Isle of Man and Gibraltar, and for Andorra, Monaco, San Marino and Vatican City. The game goes by the region and the time zone your phone is set to. One of them pointing to these places is enough (for the United Kingdom and its islands, the time zone decides), and if it can read neither, nothing is recorded. It looks at both on your phone only, without your location and without the internet, and does not store or send them. A phone set to another region and another time zone cannot be recognised. If you come to one of these places from somewhere else, the game stops once your phone shows it, and deletes the number described below and everything still waiting. When you leave again it goes on under a new number, unless you switched it off.
 
-Everywhere else, after your second trip into the mine the game asks once whether you want to share how you play. Until you say yes, nothing about it is recorded or sent. If you say no, or close the question, nothing is. You can change your answer at any time with "Share how you play" in Settings.
+Everywhere else the game tells us how you play, from the first start. You can switch this off at any time with "Share how you play" in Settings. From then on nothing about it is recorded or sent.
 
-If you say yes, the game makes a random number for this copy of the game and sends short notes with it: that you opened the game and on which day after your first one, which trips you made and how deep, which parts of the village and which tools you reached, whether you saw the end of the free part, opened the page "Full game", tapped to buy and got it, and errors. Notes about errors also name your phone model. Each note has the time and the version of the game. Your name, your email address, your place and your phone's own ids are not in it.
+For this the game makes a random number for this copy of the game and sends short notes with it: that you opened the game and on which day after your first one, which trips you made and how deep, which parts of the village and which tools you reached, whether you saw the end of the free part, opened the page "Full game", tapped to buy and got it, and errors. Notes about errors also name your phone model. Each note has the time and the version of the game. Your name, your email address, your place and your phone's own ids are not in it.
 
-We use this to find out where players stop, whether they come back and what goes wrong. The legal ground is your consent. The notes go to PostHog, a service that stores them for us in the European Union and works for us only. Like every service on the internet it receives your internet address with them; we have set it not to keep that address. The notes are kept for about one year. PostHog's own policy: [posthog.com/privacy](https://posthog.com/privacy).
+We use this to find out where players stop, whether they come back and what goes wrong. Our reason for using it is our interest in making the game better, and you can object at any time with the switch in Settings. The notes go to PostHog, a service that stores them for us in the European Union and works for us only. Like every service on the internet it receives your internet address with them; we have set it not to keep that address. The notes are kept for about one year. PostHog's own policy: [posthog.com/privacy](https://posthog.com/privacy).
 
-Switching it off deletes the number and everything that was still waiting on your phone. "Start over" does the same, and makes a new number if your answer was yes. What was sent before stays until its year is over, or until you ask us to delete it (see "Deleting your data").
+Switching it off deletes the number and everything that was still waiting on your phone. "Start over" does the same, and makes a new number if sharing is on. What was sent before stays until its year is over, or until you ask us to delete it (see "Deleting your data").
 
 ## What stays on your phone
 
@@ -38,7 +38,7 @@ If you say yes to notifications, the game asks your phone to tell you when long 
 
 - No name, email address, phone number or account.
 - No advertising identifiers, and no ads.
-- Nothing about how you play, unless you said yes (see "How you play").
+- Nothing about how you play in the places named under "How you play", or anywhere once you switch it off.
 - No location from your phone's sensors, microphone, camera, contacts or calendar access, and the game cannot see your photos.
 
 ## What leaves your phone only when you choose
